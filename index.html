@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Luxz Murata — Proyectos de desarrollo, herramientas, ports de juegos y mods.">
-  <meta name="theme-color" content="#0b0f0c">
+  <meta name="theme-color" content="#0b0e14">
   <meta name="color-scheme" content="dark">
   <title>luxz_murata ~ proyectos</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0f0c'/%3E%3Ctext x='5' y='21' font-family='monospace' font-size='16' fill='%237ee787'%3E%26gt%3B_%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0e14'/%3E%3Ctext x='5' y='21' font-family='monospace' font-size='16' fill='%237db0ff'%3E%26gt%3B_%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -31,7 +31,7 @@
 
     <main>
       <section class="hero" id="inicio">
-        <div class="container">
+        <div class="container hero-inner">
           <p class="eyebrow"><span class="prompt" aria-hidden="true">$</span> cat perfil.txt</p>
           <h1 class="hero-title">luxz murata<span class="cursor" aria-hidden="true">_</span></h1>
           <p class="hero-lead">Desarrollo proyectos, herramientas y ports. Trabajo enfocado en que las cosas funcionen, se vean limpias y sean fáciles de usar.</p>
@@ -58,80 +58,65 @@
 
       <section class="section" id="proyectos">
         <div class="container">
-          <div class="section-head">
-            <p class="eyebrow"><span class="prompt" aria-hidden="true">$</span> ls -la ./proyectos</p>
+          <div class="section-head section-head-center">
+            <p class="eyebrow eyebrow-center"><span class="prompt" aria-hidden="true">$</span> ls -la ./proyectos</p>
             <h2 class="section-title">Proyectos realizados</h2>
-            <p class="section-lead">Herramientas, ports y proyectos en los que he trabajado. Algunos se obtienen por Discord.</p>
+            <p class="section-lead section-lead-center">Herramientas, ports y proyectos en los que he trabajado. Algunos se obtienen por Discord.</p>
           </div>
 
-          <div class="project-list">
-            <article class="project-row featured">
-              <div class="project-main">
-                <div class="project-top">
-                  <p class="project-index">01</p>
-                  <div class="project-tags">
-                    <span class="tag">fortnite</span>
-                    <span class="tag">tool</span>
-                    <span class="tag tag-ok">disponible</span>
-                  </div>
-                </div>
-                <h3 class="project-name">EasyLobbys <span class="version">v1.0.0</span></h3>
-                <p class="project-desc">La forma más fácil de tener bots en Fortnite de manera profesional. Configuración simple, enfoque práctico y listo para usar.</p>
-                <ul class="project-meta">
-                  <li><span class="meta-key">tipo</span> programa / herramienta</li>
-                  <li><span class="meta-key">plataforma</span> Windows (.exe)</li>
-                  <li><span class="meta-key">acceso</span> por Discord</li>
-                </ul>
+          <div class="projects-grid">
+            <article class="project-card featured">
+              <div class="project-card-top">
+                <p class="project-index">01</p>
+                <span class="tag tag-ok">disponible</span>
               </div>
-              <div class="project-side">
-                <p class="project-note">Para obtenerlo, entra a mi Discord.</p>
+              <p class="project-kind">fortnite / tool</p>
+              <h3 class="project-name">EasyLobbys <span class="version">v1.0.0</span></h3>
+              <p class="project-desc">La forma más fácil de tener bots en Fortnite de manera profesional. Configuración simple, enfoque práctico y listo para usar.</p>
+              <div class="project-meta">
+                <p><span class="meta-key">tipo</span> programa / herramienta</p>
+                <p><span class="meta-key">plataforma</span> Windows (.exe)</p>
+                <p><span class="meta-key">acceso</span> por Discord</p>
+              </div>
+              <div class="project-footer">
+                <span class="project-note">Obtener por Discord</span>
                 <a class="btn btn-primary btn-small" href="#contacto">obtener</a>
               </div>
             </article>
 
-            <article class="project-row">
-              <div class="project-main">
-                <div class="project-top">
-                  <p class="project-index">02</p>
-                  <div class="project-tags">
-                    <span class="tag">minecraft</span>
-                    <span class="tag">mods</span>
-                    <span class="tag tag-wip">en desarrollo / por encargo</span>
-                  </div>
-                </div>
-                <h3 class="project-name">Ports de mods de Minecraft</h3>
-                <p class="project-desc">Actualización y port de mods que se quedaron sin actualizar a versiones nuevas. Ejemplo: Jenny's Mod y otros mods abandonados.</p>
-                <ul class="project-meta">
-                  <li><span class="meta-key">tipo</span> port / actualización</li>
-                  <li><span class="meta-key">enfoque</span> compatibilidad y estabilidad</li>
-                </ul>
+            <article class="project-card">
+              <div class="project-card-top">
+                <p class="project-index">02</p>
+                <span class="tag tag-wip">en desarrollo</span>
               </div>
-              <div class="project-side">
-                <p class="project-note">¿Tienes un mod que quieres portar?</p>
-                <a class="btn btn-ghost btn-small" href="#contacto" data-inquiry="Port de mod de Minecraft">consultar</a>
+              <p class="project-kind">minecraft / mods</p>
+              <h3 class="project-name">Ports de mods de Minecraft</h3>
+              <p class="project-desc">Actualización y port de mods que se quedaron sin actualizar a versiones nuevas. Ejemplo: Jenny's Mod y otros mods abandonados.</p>
+              <div class="project-meta">
+                <p><span class="meta-key">tipo</span> port / actualización</p>
+                <p><span class="meta-key">enfoque</span> compatibilidad y estabilidad</p>
+              </div>
+              <div class="project-footer">
+                <span class="project-note">Disponible por encargo</span>
+                <a class="btn btn-ghost btn-small" href="#contacto">consultar</a>
               </div>
             </article>
 
-            <article class="project-row">
-              <div class="project-main">
-                <div class="project-top">
-                  <p class="project-index">03</p>
-                  <div class="project-tags">
-                    <span class="tag">games</span>
-                    <span class="tag">ports</span>
-                    <span class="tag tag-wip">en desarrollo</span>
-                  </div>
-                </div>
-                <h3 class="project-name">Ports de juegos antiguos</h3>
-                <p class="project-desc">Proyectos para traer juegos antiguos a entornos modernos, conservando la esencia original y mejorando la compatibilidad.</p>
-                <ul class="project-meta">
-                  <li><span class="meta-key">tipo</span> port / preservación</li>
-                  <li><span class="meta-key">enfoque</span> jugable en sistemas actuales</li>
-                </ul>
+            <article class="project-card">
+              <div class="project-card-top">
+                <p class="project-index">03</p>
+                <span class="tag tag-wip">en desarrollo</span>
               </div>
-              <div class="project-side">
-                <p class="project-note">Detalles y demos por Discord.</p>
-                <a class="btn btn-ghost btn-small" href="#contacto" data-inquiry="Port de juego antiguo">consultar</a>
+              <p class="project-kind">games / ports</p>
+              <h3 class="project-name">Ports de juegos antiguos</h3>
+              <p class="project-desc">Proyectos para traer juegos antiguos a entornos modernos, conservando la esencia original y mejorando la compatibilidad.</p>
+              <div class="project-meta">
+                <p><span class="meta-key">tipo</span> port / preservación</p>
+                <p><span class="meta-key">enfoque</span> jugable en sistemas actuales</p>
+              </div>
+              <div class="project-footer">
+                <span class="project-note">Detalles por Discord</span>
+                <a class="btn btn-ghost btn-small" href="#contacto">consultar</a>
               </div>
             </article>
           </div>
@@ -142,9 +127,10 @@
 
       <section class="section section-alt" id="sobre">
         <div class="container about-layout">
-          <div>
+          <div class="about-left">
             <p class="eyebrow"><span class="prompt" aria-hidden="true">$</span> whoami</p>
             <h2 class="section-title">Sobre mí</h2>
+            <p class="section-lead">Proyectos simples, funcionales y bien hechos.</p>
           </div>
           <div class="about-text">
             <p>Soy <span class="accent">Luxz Murata</span>. Me gusta crear proyectos que resuelvan algo concreto: herramientas, ports y modificaciones.</p>
@@ -161,65 +147,26 @@
 
       <section class="section" id="contacto">
         <div class="container contact-layout">
-          <div>
-            <p class="eyebrow"><span class="prompt" aria-hidden="true">$</span> ./contactar.sh</p>
+          <div class="section-head section-head-center">
+            <p class="eyebrow eyebrow-center"><span class="prompt" aria-hidden="true">$</span> ./contactar.sh</p>
             <h2 class="section-title">Contacto</h2>
-            <p class="section-lead">Para obtener un proyecto o pedir uno a medida, escríbeme por Discord.</p>
-            <div class="contact-channels">
-              <div class="channel channel-primary">
-                <div class="channel-body">
-                  <p class="channel-label">discord (principal)</p>
-                  <p class="channel-value">próximamente</p>
-                  <p class="channel-hint">El servidor está por crearse. Mientras tanto, pregunta por aquí.</p>
-                </div>
-                <span class="channel-badge">soon</span>
-              </div>
-              <a class="channel" href="https://github.com/luxzmurata" target="_blank" rel="noopener noreferrer">
-                <div class="channel-body">
-                  <p class="channel-label">github</p>
-                  <p class="channel-value">github.com/luxzmurata</p>
-                </div>
-                <span class="channel-arrow" aria-hidden="true">-&gt;</span>
-              </a>
-            </div>
+            <p class="section-lead section-lead-center">Para obtener un proyecto o pedir uno a medida, contáctame por Discord.</p>
           </div>
 
-          <div class="contact-form-wrap">
-            <div class="terminal-bar">
-              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-              <span class="terminal-bar-title">nuevo_mensaje</span>
+          <div class="contact-grid">
+            <div class="channel channel-primary">
+              <p class="channel-label">discord (principal)</p>
+              <p class="channel-value">próximamente</p>
+              <p class="channel-hint">El servidor está por crearse. Aquí aparecerá el enlace.</p>
+              <span class="channel-badge">soon</span>
             </div>
-            <form class="contact-form" id="contact-form" novalidate>
-              <div class="form-field">
-                <label class="form-label" for="name">nombre</label>
-                <input class="form-input" type="text" id="name" name="name" placeholder="tu nombre" autocomplete="name" required>
-              </div>
-              <div class="form-field">
-                <label class="form-label" for="email">correo</label>
-                <input class="form-input" type="email" id="email" name="email" placeholder="tu@correo.com" autocomplete="email" required>
-              </div>
-              <div class="form-field">
-                <label class="form-label" for="type">asunto</label>
-                <div class="select-wrap">
-                  <select class="form-input form-select" id="type" name="type">
-                    <option value="EasyLobbys">EasyLobbys</option>
-                    <option value="Port de mod de Minecraft">Port de mod de Minecraft</option>
-                    <option value="Port de juego antiguo">Port de juego antiguo</option>
-                    <option value="Proyecto a medida">Proyecto a medida</option>
-                    <option value="Otro">Otro</option>
-                  </select>
-                </div>
-              </div>
-              <div class="form-field">
-                <label class="form-label" for="message">mensaje</label>
-                <textarea class="form-input form-textarea" id="message" name="message" rows="5" placeholder="cuéntame qué necesitas..." required></textarea>
-              </div>
-              <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
-              <div class="form-actions">
-                <button type="submit" class="btn btn-primary btn-full">enviar_mensaje()</button>
-                <p class="form-hint">Abre tu correo con el mensaje listo. Cambia el destino en <code>script.js</code>.</p>
-              </div>
-            </form>
+
+            <a class="channel" href="https://github.com/luxzmurata" target="_blank" rel="noopener noreferrer">
+              <p class="channel-label">github</p>
+              <p class="channel-value">github.com/luxzmurata</p>
+              <p class="channel-hint">Repositorios y proyectos públicos.</p>
+              <span class="channel-arrow" aria-hidden="true">-&gt;</span>
+            </a>
           </div>
         </div>
       </section>
