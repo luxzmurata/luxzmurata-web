@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LuxzMurataDev — Desarrollo de software, mods y proyectos digitales a medida. Soluciones profesionales con un enfoque minimalista y preciso.">
+  <meta name="theme-color" content="#07090f">
+  <meta name="color-scheme" content="dark">
+  <title>LuxzMurataDev — Desarrollo & Proyectos Digitales</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%238ab4ff' stroke-width='1.5'/%3E%3Ccircle cx='16' cy='16' r='2.5' fill='%23c7d8ff'/%3E%3Ccircle cx='24.5' cy='10' r='1.2' fill='%238ab4ff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Ambient background layers -->
+  <div class="space-bg" aria-hidden="true">
+    <div class="stars stars-sm"></div>
+    <div class="stars stars-md"></div>
+    <div class="stars stars-lg"></div>
+    <div class="glow glow-a"></div>
+    <div class="glow glow-b"></div>
+    <div class="orbit orbit-a">
+      <span class="orbit-dot"></span>
+    </div>
+    <div class="orbit orbit-b">
+      <span class="orbit-dot"></span>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#inicio" aria-label="LuxzMurataDev inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="9.5" stroke="currentColor" stroke-width="1.2" opacity="0.7"/>
+            <ellipse cx="16" cy="16" rx="14" ry="5.5" stroke="currentColor" stroke-width="0.9" opacity="0.35" transform="rotate(-20 16 16)"/>
+            <circle cx="16" cy="16" r="2.2" fill="currentColor"/>
+            <circle cx="24.8" cy="9.5" r="1.1" fill="#8ab4ff"/>
+          </svg>
+        </span>
+        <span class="brand-name">LuxzMurata<span class="brand-accent">Dev</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a class="nav-link" href="#servicios">Servicios</a>
+        <a class="nav-link" href="#proyectos">Proyectos</a>
+        <a class="nav-link" href="#proceso">Proceso</a>
+        <a class="nav-link" href="#contacto">Contacto</a>
+        <a class="btn btn-primary btn-sm nav-cta" href="#contacto">
+          <span>Hablemos</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+      <div class="container hero-inner">
+        <p class="eyebrow hero-eyebrow">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span>Desarrollo digital independiente</span>
+        </p>
+
+        <h1 class="hero-title">
+          <span class="hero-title-line">Ideas que orbitan.</span>
+          <span class="hero-title-line hero-title-soft">Software que aterriza.</span>
+        </h1>
+
+        <p class="hero-lead">
+          Soy <strong>LuxzMurataDev</strong>. Diseño y desarrollo programas, mods y
+          proyectos digitales a medida. Trabajo con precisión, estética minimalista
+          y una obsesión sana por los detalles.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#proyectos">
+            <span>Ver proyectos</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#servicios">
+            <span>Servicios</span>
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-value">A medida</span>
+            <span class="stat-label">Cada proyecto adaptado a ti</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-value">Cuidado</span>
+            <span class="stat-label">Calidad por encima de cantidad</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-value">Directo</span>
+            <span class="stat-label">Trato cercano y transparente</span>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-hint" href="#servicios" aria-label="Bajar a servicios">
+        <span class="scroll-hint-line"></span>
+        <span class="scroll-hint-text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="servicios">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span>Lo que hago</span>
+          </p>
+          <div class="section-heading-row">
+            <h2 class="section-title">Servicios pensados<br><span class="text-soft">para construir lo que imaginas.</span></h2>
+            <p class="section-lead">Desde una idea en bruto hasta un proyecto listo para usarse. Tú traes la visión, yo me encargo de darle forma.</p>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none"><path d="M8 7 3 12l5 5M16 7l5 5-5 5M13 6l-2 12" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <p class="service-index">01</p>
+            <h3 class="service-title">Software a medida</h3>
+            <p class="service-desc">Programas y herramientas creadas desde cero según lo que necesitas. Funcionales, limpios y hechos para durar.</p>
+            <ul class="service-tags">
+              <li>Apps</li>
+              <li>Herramientas</li>
+              <li>Automatización</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none"><path d="M14 6 8.5 11.5a2.12 2.12 0 0 0 3 3L16 10a3.18 3.18 0 0 0-4.5-4.5L7 10a4.24 4.24 0 0 0 6 6l4.5-4.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <p class="service-index">02</p>
+            <h3 class="service-title">Mods & personalización</h3>
+            <p class="service-desc">Modificaciones y ajustes para llevar tus experiencias al siguiente nivel. Detalles que se sienten a la primera.</p>
+            <ul class="service-tags">
+              <li>Mods</li>
+              <li>Configs</li>
+              <li>Tweaks</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none"><path d="M12 3v2.5M12 18.5V21M4.22 7.22l1.77 1.77M18.01 18.01l1.77 1.77M3 12h2.5M18.5 12H21M4.22 16.78l1.77-1.77M18.01 5.99l1.77-1.77" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.3"/></svg>
+            </div>
+            <p class="service-index">03</p>
+            <h3 class="service-title">Proyectos listos</h3>
+            <p class="service-desc">Proyectos ya creados, pulidos y disponibles para que los uses al instante. Compra, descarga y listo.</p>
+            <ul class="service-tags">
+              <li>Plantillas</li>
+              <li>Proyectos</li>
+              <li>Recursos</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects / Catalog -->
+    <section class="section section-alt" id="proyectos">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span>Catálogo</span>
+          </p>
+          <div class="section-heading-row">
+            <h2 class="section-title">Proyectos con<br><span class="text-soft">identidad propia.</span></h2>
+            <p class="section-lead">Una selección de trabajos y productos. Algunos listos para llevar, otros creados bajo pedido.</p>
+          </div>
+        </div>
+
+        <div class="filter-bar" aria-label="Filtrar proyectos">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="programa">Programas</button>
+          <button class="filter-btn" data-filter="mod">Mods</button>
+          <button class="filter-btn" data-filter="proyecto">Proyectos</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card" data-category="programa">
+            <div class="project-media">
+              <div class="project-media-art art-1" aria-hidden="true">
+                <svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                  <defs>
+                    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" style="stop-color:#1a2340"/>
+                      <stop offset="100%" style="stop-color:#0b1020"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="400" height="260" fill="url(#g1)"/>
+                  <circle cx="290" cy="90" r="70" fill="none" stroke="#8ab4ff" stroke-width="0.6" opacity="0.35"/>
+                  <circle cx="290" cy="90" r="42" fill="none" stroke="#8ab4ff" stroke-width="0.6" opacity="0.25"/>
+                  <circle cx="290" cy="90" r="6" fill="#b8d0ff" opacity="0.9"/>
+                  <circle cx="348" cy="58" r="2.5" fill="#8ab4ff"/>
+                  <circle cx="248" cy="132" r="1.8" fill="#c7a6ff"/>
+                  <path d="M40 190 L110 140 L160 160 L230 100 L320 125 L370 80" fill="none" stroke="#8ab4ff" stroke-width="1" opacity="0.5"/>
+                  <path d="M40 210 L110 165 L160 180 L230 130 L320 150 L370 110" fill="none" stroke="#c7a6ff" stroke-width="0.7" opacity="0.3"/>
+                  <g fill="#dce8ff" opacity="0.35">
+                    <circle cx="60" cy="55" r="1"/><circle cx="140" cy="35" r="0.8"/><circle cx="200" cy="70" r="1.1"/><circle cx="90" cy="110" r="0.7"/><circle cx="360" cy="180" r="1"/><circle cx="175" cy="220" r="0.8"/><circle cx="30" cy="150" r="0.9"/>
+                  </g>
+                </svg>
+              </div>
+              <div class="project-badges">
+                <span class="badge">Programa</span>
+                <span class="badge badge-status badge-available">Disponible</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Tu próximo programa</h3>
+              <p class="project-desc">Una herramienta diseñada para resolver un problema real con una interfaz limpia y un rendimiento sólido.</p>
+              <div class="project-meta">
+                <span class="project-price">A consultar</span>
+                <a class="project-link" href="#contacto" data-inquiry="Tu próximo programa">
+                  <span>Consultar</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card" data-category="mod">
+            <div class="project-media">
+              <div class="project-media-art art-2" aria-hidden="true">
+                <svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                  <defs>
+                    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" style="stop-color:#1e1835"/>
+                      <stop offset="100%" style="stop-color:#0c0a18"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="400" height="260" fill="url(#g2)"/>
+                  <polygon points="200,55 218,105 272,105 228,138 244,188 200,157 156,188 172,138 128,105 182,105" fill="none" stroke="#c7a6ff" stroke-width="0.8" opacity="0.6"/>
+                  <polygon points="200,82 210,110 240,110 216,128 225,156 200,138 175,156 184,128 160,110 190,110" fill="#c7a6ff" opacity="0.07"/>
+                  <circle cx="200" cy="125" r="95" fill="none" stroke="#c7a6ff" stroke-width="0.5" opacity="0.2" stroke-dasharray="4 6"/>
+                  <g fill="#e6dcff" opacity="0.35">
+                    <circle cx="70" cy="50" r="1"/><circle cx="330" cy="70" r="1.2"/><circle cx="310" cy="200" r="0.8"/><circle cx="100" cy="210" r="1"/><circle cx="350" cy="140" r="0.7"/><circle cx="50" cy="150" r="0.9"/>
+                  </g>
+                  <circle cx="105" cy="95" r="2" fill="#c7a6ff" opacity="0.7"/>
+                  <circle cx="305" cy="170" r="1.5" fill="#8ab4ff" opacity="0.7"/>
+                </svg>
+              </div>
+              <div class="project-badges">
+                <span class="badge">Mod</span>
+                <span class="badge badge-status badge-order">Bajo pedido</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Mod personalizado</h3>
+              <p class="project-desc">Modificaciones hechas a tu gusto, con integración cuidada y el acabado que marca la diferencia.</p>
+              <div class="project-meta">
+                <span class="project-price">A consultar</span>
+                <a class="project-link" href="#contacto" data-inquiry="Mod personalizado">
+                  <span>Consultar</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card" data-category="proyecto">
+            <div class="project-media">
+              <div class="project-media-art art-3" aria-hidden="true">
+                <svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                  <defs>
+                    <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" style="stop-color:#122238"/>
+                      <stop offset="100%" style="stop-color:#080f1a"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="400" height="260" fill="url(#g3)"/>
+                  <ellipse cx="200" cy="145" rx="120" ry="38" fill="none" stroke="#7fd4c7" stroke-width="0.7" opacity="0.35"/>
+                  <ellipse cx="200" cy="145" rx="120" ry="38" fill="none" stroke="#7fd4c7" stroke-width="6" opacity="0.04"/>
+                  <circle cx="200" cy="130" r="34" fill="none" stroke="#7fd4c7" stroke-width="0.8" opacity="0.55"/>
+                  <circle cx="200" cy="130" r="34" fill="#7fd4c7" opacity="0.04"/>
+                  <path d="M166 130 Q200 110 234 130 Q200 150 166 130 Z" fill="#7fd4c7" opacity="0.08" stroke="#7fd4c7" stroke-width="0.6"/>
+                  <g fill="#d7f5ef" opacity="0.35">
+                    <circle cx="55" cy="60" r="1"/><circle cx="340" cy="55" r="1.1"/><circle cx="320" cy="210" r="0.8"/><circle cx="80" cy="200" r="0.9"/><circle cx="150" cy="40" r="0.7"/><circle cx="260" cy="230" r="1"/>
+                  </g>
+                  <circle cx="320" cy="145" r="2.2" fill="#7fd4c7"/>
+                  <circle cx="86" cy="132" r="1.4" fill="#8ab4ff" opacity="0.7"/>
+                </svg>
+              </div>
+              <div class="project-badges">
+                <span class="badge">Proyecto</span>
+                <span class="badge badge-status badge-soon">Próximamente</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Proyecto en órbita</h3>
+              <p class="project-desc">Algo nuevo está en camino. Un proyecto pensado para sorprender, construido con calma y detalle.</p>
+              <div class="project-meta">
+                <span class="project-price">Pronto</span>
+                <a class="project-link" href="#contacto" data-inquiry="Proyecto en órbita">
+                  <span>Avísame</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="catalog-note">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="vertical-align:-2px; flex-shrink:0;"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.3"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+          <span>El catálogo crece con el tiempo. Si buscas algo específico, <a class="inline-link" href="#contacto">pídelo a medida</a>.</span>
+        </p>
+      </div>
+    </section>
+    <!-- Process -->
+    <section class="section" id="proceso">
+      <div class="container">
+        <div class="section-heading section-heading-center">
+          <p class="eyebrow eyebrow-center">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span>Cómo trabajo</span>
+            <span class="eyebrow-line" aria-hidden="true"></span>
+          </p>
+          <h2 class="section-title">Simple, claro y sin ruido.</h2>
+          <p class="section-lead section-lead-center">Un proceso directo para que sepas qué esperar en cada paso.</p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step">
+            <div class="process-top">
+              <span class="process-num">01</span>
+              <span class="process-line" aria-hidden="true"></span>
+            </div>
+            <h3 class="process-title">Exploramos tu idea</h3>
+            <p class="process-desc">Me cuentas qué necesitas, qué imaginas y para qué lo quieres. Definimos el objetivo juntos.</p>
+          </div>
+          <div class="process-step">
+            <div class="process-top">
+              <span class="process-num">02</span>
+              <span class="process-line" aria-hidden="true"></span>
+            </div>
+            <h3 class="process-title">Diseño y construcción</h3>
+            <p class="process-desc">Le doy forma al proyecto con cuidado, manteniéndote al tanto del progreso y las decisiones.</p>
+          </div>
+          <div class="process-step">
+            <div class="process-top">
+              <span class="process-num">03</span>
+              <span class="process-line" aria-hidden="true"></span>
+            </div>
+            <h3 class="process-title">Entrega pulida</h3>
+            <p class="process-desc">Recibes un resultado limpio, funcional y listo para usarse. Con soporte para dejarlo fino.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Custom order CTA banner -->
+    <section class="section section-cta">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-banner-glow" aria-hidden="true"></div>
+          <div class="cta-banner-content">
+            <p class="eyebrow">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              <span>Pedido personalizado</span>
+            </p>
+            <h2 class="cta-banner-title">¿Tienes algo en mente?</h2>
+            <p class="cta-banner-text">Cuéntame tu idea y la convertimos en algo real. Sin compromiso, sin vueltas.</p>
+          </div>
+          <div class="cta-banner-action">
+            <a class="btn btn-primary" href="#contacto">
+              <span>Pedir un proyecto</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contacto">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-intro">
+            <p class="eyebrow">
+              <span class="eyebrow-line" aria-hidden="true"></span>
+              <span>Contacto</span>
+            </p>
+            <h2 class="section-title">Pongamos tu idea<br><span class="text-soft">en órbita.</span></h2>
+            <p class="section-lead">¿Quieres un programa a medida, un mod o uno de mis proyectos? Escríbeme y lo vemos.</p>
+
+            <div class="contact-channels">
+              <!-- TODO: Reemplaza estos enlaces con tus datos reales -->
+              <a class="channel" href="https://discord.com/users/TU_USUARIO" target="_blank" rel="noopener noreferrer" id="channel-discord">
+                <span class="channel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><path d="M8.5 10.5a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm7 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2Z" fill="currentColor"/><path d="M8 7.5c1.2-.6 2.5-.9 4-.9s2.8.3 4 .9l.4-.8c.3-.5.8-.8 1.4-.7 1 .1 2.2.5 3 1.2.2.2.4.4.5.7 1 2.3 1.6 4.8 1.7 7.4 0 .3 0 .6-.2.9-.9 1.3-2.6 2.2-4.2 2.7-.5.1-1 0-1.3-.4l-.8-1.1c-.8.2-1.7.3-2.5.3s-1.7-.1-2.5-.3l-.8 1.1c-.3.4-.8.5-1.3.4-1.6-.5-3.3-1.4-4.2-2.7-.2-.3-.2-.6-.2-.9.1-2.6.7-5.1 1.7-7.4.1-.3.3-.5.5-.7.8-.7 2-1.1 3-1.2.6-.1 1.1.2 1.4.7l.4.8Z" stroke="currentColor" stroke-width="1.2"/></svg>
+                </span>
+                <span class="channel-body">
+                  <span class="channel-label">Discord</span>
+                  <span class="channel-value">@tu_usuario</span>
+                </span>
+                <svg class="channel-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+
+              <a class="channel" href="mailto:tu@email.com" id="channel-email">
+                <span class="channel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><path d="M4 7l6.4 6.4a2.3 2.3 0 0 0 3.2 0L20 7" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.3"/></svg>
+                </span>
+                <span class="channel-body">
+                  <span class="channel-label">Email</span>
+                  <span class="channel-value">tu@email.com</span>
+                </span>
+                <svg class="channel-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+
+              <a class="channel" href="https://github.com/tu_usuario" target="_blank" rel="noopener noreferrer" id="channel-github">
+                <span class="channel-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49v-1.72c-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.27 2.75 1.05A9.36 9.36 0 0 1 12 6.95c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.02 10.02 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z"/></svg>
+                </span>
+                <span class="channel-body">
+                  <span class="channel-label">GitHub</span>
+                  <span class="channel-value">github.com/tu_usuario</span>
+                </span>
+                <svg class="channel-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+
+            <p class="contact-note">También puedes usar el formulario y te prepararé el mensaje para enviarlo por tu canal favorito.</p>
+          </div>
+
+          <div class="contact-form-wrap">
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-field">
+                <label class="form-label" for="name">Nombre</label>
+                <input class="form-input" type="text" id="name" name="name" placeholder="Tu nombre" autocomplete="name" required>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="email">Tu correo</label>
+                <input class="form-input" type="email" id="email" name="email" placeholder="tu@correo.com" autocomplete="email" required>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="type">Tipo de pedido</label>
+                <div class="select-wrap">
+                  <select class="form-input form-select" id="type" name="type">
+                    <option value="Proyecto a medida">Proyecto a medida</option>
+                    <option value="Programa">Programa</option>
+                    <option value="Mod">Mod</option>
+                    <option value="Proyecto ya creado">Proyecto ya creado</option>
+                    <option value="Otro">Otro</option>
+                  </select>
+                  <svg class="select-caret" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                </div>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="message">Mensaje</label>
+                <textarea class="form-input form-textarea" id="message" name="message" rows="5" placeholder="Cuéntame qué tienes en mente..." required></textarea>
+              </div>
+              <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-full">
+                  <span>Preparar mensaje</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <p class="form-hint">Esto abrirá tu correo con el mensaje listo. Puedes cambiar el destino en el código.</p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="9.5" stroke="currentColor" stroke-width="1.2" opacity="0.7"/>
+            <ellipse cx="16" cy="16" rx="14" ry="5.5" stroke="currentColor" stroke-width="0.9" opacity="0.35" transform="rotate(-20 16 16)"/>
+            <circle cx="16" cy="16" r="2.2" fill="currentColor"/>
+            <circle cx="24.8" cy="9.5" r="1.1" fill="#8ab4ff"/>
+          </svg>
+        </div>
+        <div>
+          <p class="footer-name">LuxzMurata<span class="brand-accent">Dev</span></p>
+          <p class="footer-tagline">Creando en la órbita digital.</p>
+        </div>
+      </div>
+
+      <div class="footer-nav">
+        <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+
+      <div class="footer-meta">
+        <p class="footer-copy">&copy; <span id="footer-year"></span> LuxzMurataDev. Todos los derechos reservados.</p>
+        <p class="footer-note">Hecho con cuidado, línea por línea.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
